@@ -9,3 +9,5 @@ int main
   A a;
 ```
 In this example, "a" is the object of type A, which is just a class.
+
+Source: https://www.geeksforgeeks.org/c-classes-and-objects/
