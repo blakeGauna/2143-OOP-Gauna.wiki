@@ -8,3 +8,4 @@ Private: This access specifier means information can be accessed within the scop
 
 ![](https://lh3.googleusercontent.com/proxy/D-YT_qLAbJK1kYDhUn7F0tCypSi67LgNaHQ7RuGEJuBBfksbjuol2NqIyYDjxI-JFgtH5mr4sJhwXd920X6NK391elldCTyqmf1v)
 
+Source: https://www.programiz.com/cpp-programming/public-protected-private-inheritance
