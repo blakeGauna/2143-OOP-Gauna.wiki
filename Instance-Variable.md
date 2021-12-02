@@ -1,30 +1,14 @@
-The instance variables are also known as objects. The instance variables are used to access the class members from outside the class. 
+Instance variables are non-static variables and are declared in a class outside any method, constructor or block.
 
 ```cpp
-class Sample{
-    public:
-        int a, b;
-        void setData(){
-            cout << "Enter a and b values: ";
-            cin >> a >> b;
-        }
-        void getData(){
-            cout << "a = " << a << endl << "b = " << b << endl;
-        }
-};
-
-int main()
+class Example
 {
-    Sample s;
-
-    s.setData();
-    s.getData();
-
-    return 0;
+    static int a; // static variable
+    int b;        // instance variable
 }
 ```
 
-In this example, "s" is the instance variable being created of type Sample, which is just a user-defined data type, or class.
+In this example, "b" is the instance variable because it is declared in a class, and it is not static.
 
 
-Source: http://btechsmartclass.com/c_plus_plus/theory_tutorials/cplusplus_variables.html
+Source: https://www.geeksforgeeks.org/variables-in-c/
