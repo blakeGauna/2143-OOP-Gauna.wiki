@@ -4,3 +4,4 @@ Is a variable that is associated with a specific object, and accessible for all 
 
 In this example, real and imag are the member variables.
 
+Source: https://en.wikipedia.org/wiki/Member_variable
