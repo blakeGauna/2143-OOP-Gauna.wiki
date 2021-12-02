@@ -62,3 +62,5 @@ class C: public B{
 
 };
 ```
+
+Source: https://www.geeksforgeeks.org/inheritance-in-c/
