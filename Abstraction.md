@@ -2,3 +2,6 @@ This is displaying only essential information and hiding the details from users.
 
 
 ![](https://cdn.splessons.com/wp-content/uploads/2016/05/abstraction-in-c-splessons.png)
+
+
+Source: https://www.geeksforgeeks.org/abstraction-in-c/
